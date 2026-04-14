@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# Node (if users experiment with the scripts in this repo itself)
+node_modules/
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Generated output if anyone tests the optimizer script against fixtures
+**/public/optimized/
